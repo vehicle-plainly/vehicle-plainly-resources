@@ -1,0 +1,302 @@
+{
+  "home": [
+    {
+      "path": "/",
+      "title": "Vehicle Plainly — VIN and Used Car Research",
+      "url": "https://www.vehicleplainly.com/",
+      "primaryRepo": "vehicle-plainly-resources"
+    }
+  ],
+  "vin-lookup": [
+    {
+      "path": "/what-is-a-vin",
+      "title": "What Is a VIN?",
+      "url": "https://www.vehicleplainly.com/what-is-a-vin",
+      "primaryRepo": "vin-lookup-education-map"
+    },
+    {
+      "path": "/vin-lookup",
+      "title": "VIN Lookup — What It Can and Cannot Show",
+      "url": "https://www.vehicleplainly.com/vin-lookup",
+      "primaryRepo": "vin-lookup-education-map"
+    },
+    {
+      "path": "/vin-check",
+      "title": "VIN Check — Informational Guide",
+      "url": "https://www.vehicleplainly.com/vin-check",
+      "primaryRepo": "vin-lookup-education-map"
+    },
+    {
+      "path": "/free-vin-check",
+      "title": "Free VIN Check — What Free Tools May Show",
+      "url": "https://www.vehicleplainly.com/free-vin-check",
+      "primaryRepo": "vin-lookup-education-map"
+    },
+    {
+      "path": "/vin-decoder",
+      "title": "VIN Decoder — What It May Show",
+      "url": "https://www.vehicleplainly.com/vin-decoder",
+      "primaryRepo": "vin-lookup-education-map"
+    },
+    {
+      "path": "/vin-number-lookup",
+      "title": "VIN Number Lookup Guide",
+      "url": "https://www.vehicleplainly.com/vin-number-lookup",
+      "primaryRepo": "vin-lookup-education-map"
+    },
+    {
+      "path": "/check-vin-before-buying",
+      "title": "Check VIN Before Buying",
+      "url": "https://www.vehicleplainly.com/check-vin-before-buying",
+      "primaryRepo": "vin-lookup-education-map"
+    },
+    {
+      "path": "/vin-mismatch",
+      "title": "VIN Mismatch Guide",
+      "url": "https://www.vehicleplainly.com/vin-mismatch",
+      "primaryRepo": "vin-lookup-education-map"
+    }
+  ],
+  "used-car": [
+    {
+      "path": "/used-car-checklist",
+      "title": "Used Car Checklist Before You Buy",
+      "url": "https://www.vehicleplainly.com/used-car-checklist",
+      "primaryRepo": "used-car-buyer-checklist-kit"
+    },
+    {
+      "path": "/questions-to-ask-when-buying-used-car",
+      "title": "Questions to Ask When Buying a Used Car",
+      "url": "https://www.vehicleplainly.com/questions-to-ask-when-buying-used-car",
+      "primaryRepo": "used-car-buyer-checklist-kit"
+    },
+    {
+      "path": "/used-car-documents",
+      "title": "Used Car Documents Guide",
+      "url": "https://www.vehicleplainly.com/used-car-documents",
+      "primaryRepo": "used-car-buyer-checklist-kit"
+    },
+    {
+      "path": "/vehicle-inspection-checklist",
+      "title": "Vehicle Inspection Checklist",
+      "url": "https://www.vehicleplainly.com/vehicle-inspection-checklist",
+      "primaryRepo": "inspection-and-test-drive-kit"
+    },
+    {
+      "path": "/pre-purchase-inspection",
+      "title": "Pre-Purchase Inspection Guide",
+      "url": "https://www.vehicleplainly.com/pre-purchase-inspection",
+      "primaryRepo": "inspection-and-test-drive-kit"
+    },
+    {
+      "path": "/used-car-inspection",
+      "title": "Used Car Inspection Guide",
+      "url": "https://www.vehicleplainly.com/used-car-inspection",
+      "primaryRepo": "inspection-and-test-drive-kit"
+    },
+    {
+      "path": "/test-drive-checklist",
+      "title": "Test Drive Checklist",
+      "url": "https://www.vehicleplainly.com/test-drive-checklist",
+      "primaryRepo": "inspection-and-test-drive-kit"
+    },
+    {
+      "path": "/used-car-red-flags",
+      "title": "Used Car Red Flags",
+      "url": "https://www.vehicleplainly.com/used-car-red-flags",
+      "primaryRepo": "used-car-buyer-checklist-kit"
+    },
+    {
+      "path": "/used-car-history",
+      "title": "Used Car History Research",
+      "url": "https://www.vehicleplainly.com/used-car-history",
+      "primaryRepo": "vehicle-history-report-limits-map"
+    }
+  ],
+  "recalls": [
+    {
+      "path": "/recall-lookup",
+      "title": "Recall Lookup — Official Sources",
+      "url": "https://www.vehicleplainly.com/recall-lookup",
+      "primaryRepo": "recall-lookup-resource-map"
+    },
+    {
+      "path": "/nhtsa-recall-lookup",
+      "title": "NHTSA Recall Lookup Guide",
+      "url": "https://www.vehicleplainly.com/nhtsa-recall-lookup",
+      "primaryRepo": "recall-lookup-resource-map"
+    },
+    {
+      "path": "/recall-lookup-by-vin",
+      "title": "Recall Lookup by VIN",
+      "url": "https://www.vehicleplainly.com/recall-lookup-by-vin",
+      "primaryRepo": "recall-lookup-resource-map"
+    },
+    {
+      "path": "/car-recall-check",
+      "title": "Car Recall Check Guide",
+      "url": "https://www.vehicleplainly.com/car-recall-check",
+      "primaryRepo": "recall-lookup-resource-map"
+    },
+    {
+      "path": "/open-recall",
+      "title": "Open Recall Guide",
+      "url": "https://www.vehicleplainly.com/open-recall",
+      "primaryRepo": "recall-lookup-resource-map"
+    },
+    {
+      "path": "/unrepaired-recall",
+      "title": "Unrepaired Recall Guide",
+      "url": "https://www.vehicleplainly.com/unrepaired-recall",
+      "primaryRepo": "recall-lookup-resource-map"
+    },
+    {
+      "path": "/used-car-recall-check",
+      "title": "Used Car Recall Check",
+      "url": "https://www.vehicleplainly.com/used-car-recall-check",
+      "primaryRepo": "recall-lookup-resource-map"
+    }
+  ],
+  "history": [
+    {
+      "path": "/vehicle-history-report",
+      "title": "Vehicle History Report — Limits and Sources",
+      "url": "https://www.vehicleplainly.com/vehicle-history-report",
+      "primaryRepo": "vehicle-history-report-limits-map"
+    }
+  ],
+  "title-brands": [
+    {
+      "path": "/vehicle-title-check",
+      "title": "Vehicle Title Check — Brands and Records",
+      "url": "https://www.vehicleplainly.com/vehicle-title-check",
+      "primaryRepo": "title-brand-education-map"
+    },
+    {
+      "path": "/car-title-history",
+      "title": "Car Title History Guide",
+      "url": "https://www.vehicleplainly.com/car-title-history",
+      "primaryRepo": "title-brand-education-map"
+    },
+    {
+      "path": "/vehicle-title-search",
+      "title": "Vehicle Title Search Guide",
+      "url": "https://www.vehicleplainly.com/vehicle-title-search",
+      "primaryRepo": "title-brand-education-map"
+    },
+    {
+      "path": "/clean-title",
+      "title": "Clean Title Guide",
+      "url": "https://www.vehicleplainly.com/clean-title",
+      "primaryRepo": "title-brand-education-map"
+    },
+    {
+      "path": "/title-brand",
+      "title": "Title Brand Guide",
+      "url": "https://www.vehicleplainly.com/title-brand",
+      "primaryRepo": "title-brand-education-map"
+    },
+    {
+      "path": "/branded-title",
+      "title": "Branded Title Guide",
+      "url": "https://www.vehicleplainly.com/branded-title",
+      "primaryRepo": "title-brand-education-map"
+    },
+    {
+      "path": "/salvage-title-check",
+      "title": "Salvage Title Check Guide",
+      "url": "https://www.vehicleplainly.com/salvage-title-check",
+      "primaryRepo": "title-brand-education-map"
+    },
+    {
+      "path": "/salvage-vs-rebuilt-title",
+      "title": "Salvage vs Rebuilt Title",
+      "url": "https://www.vehicleplainly.com/salvage-vs-rebuilt-title",
+      "primaryRepo": "title-brand-education-map"
+    },
+    {
+      "path": "/rebuilt-title",
+      "title": "Rebuilt Title Guide",
+      "url": "https://www.vehicleplainly.com/rebuilt-title",
+      "primaryRepo": "title-brand-education-map"
+    },
+    {
+      "path": "/flood-title",
+      "title": "Flood Title Guide",
+      "url": "https://www.vehicleplainly.com/flood-title",
+      "primaryRepo": "title-brand-education-map"
+    },
+    {
+      "path": "/flood-damage-car",
+      "title": "Flood Damage Car Guide",
+      "url": "https://www.vehicleplainly.com/flood-damage-car",
+      "primaryRepo": "title-brand-education-map"
+    },
+    {
+      "path": "/junk-title",
+      "title": "Junk Title Guide",
+      "url": "https://www.vehicleplainly.com/junk-title",
+      "primaryRepo": "title-brand-education-map"
+    },
+    {
+      "path": "/total-loss-vehicle",
+      "title": "Total Loss Vehicle Guide",
+      "url": "https://www.vehicleplainly.com/total-loss-vehicle",
+      "primaryRepo": "title-brand-education-map"
+    }
+  ],
+  "odometer": [
+    {
+      "path": "/odometer-reading",
+      "title": "Odometer Reading Guide",
+      "url": "https://www.vehicleplainly.com/odometer-reading",
+      "primaryRepo": "odometer-records-research-map"
+    },
+    {
+      "path": "/odometer-discrepancy",
+      "title": "Odometer Discrepancy Guide",
+      "url": "https://www.vehicleplainly.com/odometer-discrepancy",
+      "primaryRepo": "odometer-records-research-map"
+    }
+  ],
+  "trust": [
+    {
+      "path": "/about",
+      "title": "About Vehicle Plainly",
+      "url": "https://www.vehicleplainly.com/about",
+      "primaryRepo": "vehicle-plainly-resources"
+    },
+    {
+      "path": "/contact",
+      "title": "Contact Vehicle Plainly",
+      "url": "https://www.vehicleplainly.com/contact",
+      "primaryRepo": "vehicle-plainly-resources"
+    },
+    {
+      "path": "/editorial-policy",
+      "title": "Editorial Policy",
+      "url": "https://www.vehicleplainly.com/editorial-policy",
+      "primaryRepo": "vehicle-plainly-resources"
+    },
+    {
+      "path": "/affiliate-disclosure",
+      "title": "Affiliate Disclosure",
+      "url": "https://www.vehicleplainly.com/affiliate-disclosure",
+      "primaryRepo": "vehicle-plainly-resources"
+    }
+  ],
+  "legal": [
+    {
+      "path": "/privacy",
+      "title": "Privacy Policy",
+      "url": "https://www.vehicleplainly.com/privacy",
+      "primaryRepo": "vehicle-plainly-resources"
+    },
+    {
+      "path": "/terms",
+      "title": "Terms of Use",
+      "url": "https://www.vehicleplainly.com/terms",
+      "primaryRepo": "vehicle-plainly-resources"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "vehicle-plainly-resources",
+  "description": "Plain-English VIN lookup, vehicle history, recall, title brand, and used-car research resources from Vehicle Plainly.",
+  "aboutUrl": "https://www.vehicleplainly.com",
+  "topics": [
+    "vin-lookup",
+    "vin-decoder",
+    "vehicle-history",
+    "used-car",
+    "recall-lookup",
+    "title-brand",
+    "odometer",
+    "vehicle-research",
+    "vehicleplainly"
+  ]
+}
